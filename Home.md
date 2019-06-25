@@ -34,6 +34,9 @@ Above three scripts assume they are run on the same date. Otherwise the `{date}`
 
 [4 Identify_Cell_Types_Manually.R](https://github.com/nyuhuyang/scRNAseq-Immunosurveillance/blob/master/R/Rscript/Identify_Cell_Types_Manually.R)
 
+An R shiny app is built to identify cell types. [scRNAseq-Immunosurveillance](https://weillcornellmed.shinyapps.io/scRNAseq-Immunosurveillance/)
+
+
 Run `Rscript R/Rscript/Identify_Cell_Types_Manually.R "data/MouseTumor_2_{date}.Rda"`. This script use predefinde cell type markers to manually identify cell types.
 
 [5 SingleR.R](https://github.com/nyuhuyang/scRNAseq-Immunosurveillance/blob/master/R/Rscript/SingleR.R)
